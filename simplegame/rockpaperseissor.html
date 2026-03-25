@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      ROCK-PAPER-SCISSOR
+    </title>
+    <link rel="stylesheet" href="styles/rockpaperscissor.css">
+  </head>
+
+  <body><center>
+    <h3>ROCK-PAPER-SCISSOR</h3>
+    <button onclick="user='rock';console.log(user);rand();move(user);">
+      <img src="images/rock-emoji.png" class="mov" >
+    </button>
+    <button onclick="user = 'paper';console.log(user);rand();move(user)">
+      <img src="images/paper-emoji.png" class="mov">
+    </button>
+    <button onclick="user = 'scissor';console.log(user);rand();move(user)">
+      <img src="images/scissor-emoji.png" class="mov">
+    </button>
+    <p class="jschoice"></p>
+    <p class="result"></p>
+    <p class="jsscore"></p>
+    <button onclick="rset()" class="re">
+      RESET SCORE
+    </button>
+    <button class="aupl" onclick="au();rand(); ">AUTO PLAY</button></center>
+    <script src="scripts/rockpaperscissor.js"></script>  
+  </body>
+</html>

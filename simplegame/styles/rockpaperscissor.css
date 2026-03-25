@@ -1,0 +1,30 @@
+body{
+  background-color: rgb(43, 43, 43);
+  color:beige;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  font-weight:bold;
+}
+.mov{
+  /*background-color: rgb(43, 43, 43);*/
+  margin-right: 10px;
+  width: 120px;
+  height:120px;
+  margin-right:10px;
+  cursor: pointer;
+}
+.mov1{
+  height:60px;
+  margin-top: 10px;
+}
+.re,.aupl{
+  padding: 10px;
+  font-weight: bolder;
+  background-color: black;
+  color: antiquewhite;
+  cursor: pointer;
+}
+.re:hover,.aupl:hover{
+  background-color: #383737;
+}
+
